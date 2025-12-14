@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>working with tables</title>
+        <link rel="stylesheet" href="css/wabstyles.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <style>
+             main{
+                width: 80vw;
+                margin: 0.25vh 10vw;
+                padding: 0.25vw;
+            }
+       </style>
+        <hr/>
+    </head>
+    <body>
+        <header><h1>MY PERSONAL TIMETABLE</h1></header>
+        <nav>
+             <ul>
+                <a href="INDEXx.html"><li>AUTOBIOGRAPHY</li></a>
+                <a href="LISTss.html"><li>FAVORITE MEAL</li></a>
+                <li><a href="TABLESs.html">TABLES</a></li>
+                <li><a href="FORM.html">FORMS</a></li>
+            </ul>
+        </nav>
+        <main>
+        <p>ID: 10311741</p>
+        <P>NAME: Alexandrina Naa Jajama Aflah-Sackey</P>
+        <p>PROGRAM LEVEL: Level 100</p>
+        <p>SEMESTER: First semester</p>
+        <table border="1">
+            <caption> Table 1.1:Course Details</caption>
+            <tr>
+                <th>COURSE CODE</th>
+                <th>COURSE TITLE</th>
+                <th>GRADE</th>
+                <th>GRADE POINTS</th>
+            </tr>
+             <tr>
+                <td>DIPC003</td>
+                <td>BUSINESS MANAGEMENT</td>
+                <td>B-</td>
+                <td>7.5</td>
+            </tr>
+            <tr>
+                <td>DIPC005</td>
+                <td>BUSINESS MATHEMATICS</td>
+                <td>C+</td>
+                <td>6</td>
+            </tr>
+            <tr>
+                <td>DIPC009</td>
+                <td>INTRODUCTION TO INFORMATION TECHNOLOGY</td>
+                <td>B-</td>
+                <td>7.5</td>
+            </tr>
+            <tr>
+                <td>DIPT001</td>
+                <td>COMPUTER APPLICATION IN BUSINES</td>
+                <td>B-</td>
+                <td>7.5</td>
+            </tr>
+            <tr>
+                <td>DIPT003</td>
+                <td>PROGRAMMING I</td>
+                <td>B</td>
+                <td>9</td>
+            </tr>
+            <tr>
+                <th>SEMESTER GPA</th>
+                <td align="right">2.5</td>
+            </tr>
+        </table>
+
+         <hr />
+        <h3>Creating tables withmerged cells using <i>rowspan</i> and <i>colspan</i> attribute</h3>
+        <table border="1" width="500">
+            <caption>Table 1:2: Creating tables with merged cells</caption>
+            <tr align="center">
+                <td>5:30-7:00</td>
+                <td>7:30-2:00</td>
+                <td>2:00-5:00</td>
+                <td>6:00-8:00</td>
+                <td>8:30-9:00</td>
+                <td>9:45-10:45</td>
+                <td>10:45-3:00</td>
+                <td>3:00-5:30</td>
+            </tr>
+            <tr align="center">
+                <td>PREPARATION TIME</td>
+                <td rowspan="2" colspan="3">LECTURE TIME</td>
+                <td>GROUP STUDIES</td>
+                <td rowspan="2">STUDY TIME</td>
+                <td rowspan="5">SCREEN TIME</td>
+                <td rowspan="5">SLEEPING TIME</td>
+            </tr>
+            <tr align="center">
+                <td rowspan="2">SLEEPING</td>
+                <td>PORSONAL STUDIES</td>
+            </tr>
+            <tr align="center">
+                <td colspan="2" rowspan="3">LECTURE TIME</td>
+                <td colspan="2">READING TIME</td>
+                <td rowspan="3">STUDY TIME</td>
+            </tr>
+             <tr align="center">
+                <td>PREPARING FOR CLASS</td>
+                <td>NUAS MEETING</td>
+                <td>NAP TIME</td>
+             </tr>
+             <tr align="center">
+                <td>SLEEPING</td>   
+                <td>NAP TIME</td>
+                <td>DOING ASSIGNMENTS</td>
+             </tr>
+        </Table> 
+        </main>
+    </body>
+</html>

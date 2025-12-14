@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Form data</title>
+        <link rel="stylesheet" href="css/wabstyles.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <style>
+            main{
+                width: 80vw;
+                margin: 0.25vh 10vw;
+                padding: 0.25vw;
+            }
+            label{
+                display: inline-block;
+                width: 30%;
+            }
+            .req{
+                border-right-style: solid;
+                border-right-width: 5px;
+                border-right-color: red;
+            }
+            .in-text{
+                margin-bottom: 3px;
+            }
+        </style>    
+    </head>
+    <body>
+        <header>
+            <h1>ALUMNI FORM</h1>
+        </header>
+         <nav>
+            <ul>
+                <a href="INDEXx.html"><li>AUTOBIOGRAPHY</li></a>
+                <a href="LISTss.html"><li>FAVORITE MEAL</li></a>
+                <li><a href="TABLESs.html">TABLES</a></li>
+                <li><a href="FORM.html">FORMS</a></li>
+            </ul>
+        </nav> 
+        <main>
+            <form action="">
+                <label for="sname">SURNAME</label>
+                <input type="text" name="sname" class="in-text req" required placeholder="ENTER YOUR SURNAME" title="Surname">
+                <br />
+                <label for="fname">FIRST NAME</label>
+                <input type="text" name="fname" class="in-text req" required placeholder="ENTER YOUR FIRST NAME">
+                <br />
+                <label for="onames">OTHER NAME</label>
+                <input type="text" name="onames" class="in-text" placeholder="ENTER OTHER NAME">
+                <br />
+                 <fieldset>
+                    <legend>Select All sport You like</legend>
+                    <input type="checkbox" name="fsports" id="fball" value="fball"> <label for="fball">FOOTBALL</label> <br />
+                    <input type="checkbox" name="bball" id="bball" value="bball"> <label for="bball">BASKETBALL</label> <br />
+                    <input type="checkbox" name="vball" id="vball" value="vball"> <label for="vball">VOLLEYBALL</label> <br />
+                    <input type="checkbox" name="hball" id="hball" value="hball"> <label for="hball">HANDBALL</label> <br />
+                    <input type="checkbox" name="nball" id="nball" value="nbal"> <label for="nbal">NETBALL</label><br />
+                </fieldset>
+                <label for="dob">Date of Birth</label>
+                <input type="date" name="dob" id="dob" max="2025-12-01" class="in-text req"> <br />
+                <label for="RELIGION">RELIGION</label>
+                <select name="RELIGION" class="in-text" id="">
+                    <option value="Christian">Christian</option>
+                    <option value="Islam">Islam</option>
+                    <option value="Budhist">Budhist</option>
+                    <option value="Traditionalist">Traditionalist</option>
+                    <option value="other">Other</option>
+                </select><br />
+                <label for="hgt">Height(m);</label>
+                <input type="number" name="hgt" step="0.01" min="0" max="3.0"><br />
+                <label for="wgt">Weight(kg);</label>
+                <input type="number" name="wgt" step="0.05" min="0" max="1"><br />
+                <label for="phn">Phone Number:</label>
+                <input type="text" name="phn" class="in-text req"><br />
+                <label for="eml">E-mail:</label>
+                <input type="text" name="eml" class="in-text req"><br />
+                <label for="HOUSE">HOUSE</label>
+                <select name="house" class="in-text" id="">
+                    <option value="gzobo">GZOBO</option>
+                    <option value="tsagbatsera">TSAGBATSERA</option>
+                    <option value="adase">ADASE</option>
+                    <option value="nutsuga">NUTSUGA</option>
+                </select><br />
+                <label for="YOE">YEAR OF ENTRY</label>
+                <input type="text" name="YOE" class="in-text req"><br />
+                <label for="YOC">YEAR OF COMPLETION</label>
+                <input type="text" name="YOC" class="in-text req"><br />
+                <fieldset>
+                    <legend>Where you a prefect</legend>
+                      <input type="radio" name="prefect" id="prefect" value="yes"> <label for="prefect">YES</label>
+                      <input type="radio" name="prefect" id="prefect" value="no"> <label for="prefect">NO</label> <br />
+                </fieldset>
+                <label for="com">ANY COMMENT:</label><br />
+                <textarea name="com" id="" cols="50" rows="10"></textarea><br />
+                <button type="submit">REGISTER</button>
+            </form>
+        </main>
+        <hr>
+    </body>
+    <footer>Other footer links &reg<br />
+        <h5><a href="LIST.html">MY FAVORITE MEAL</a> <a href="TABLES.html">TABLES</a> <a href="AUTOBIOGRAPHY.html">AUTOBIOGRAPHY</a> <a href="FORM.html">FORMS</a></h5></footer>
+</html>
